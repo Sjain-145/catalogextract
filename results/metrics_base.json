@@ -1,0 +1,142 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "adapter": "",
+  "data": "data/test.jsonl",
+  "n": 200,
+  "max_new_tokens": 843,
+  "seed": 42,
+  "overall": {
+    "n": 200,
+    "valid_json_rate": 0.875,
+    "schema_valid_rate": 0.0,
+    "sku_precision": 0.8456624260242681,
+    "sku_recall": 0.8131282553660649,
+    "sku_f1": 0.8205724914975633,
+    "parent_f1": 0.6447063492063492,
+    "attribute_accuracy": 0.0,
+    "unmatched_f1": 0.3191612554112554,
+    "page_exact_match": 0.0
+  },
+  "seen_family": {
+    "n": 79,
+    "valid_json_rate": 0.8734177215189873,
+    "schema_valid_rate": 0.0,
+    "sku_precision": 0.8422601659943432,
+    "sku_recall": 0.8218769377413615,
+    "sku_f1": 0.8237437182847287,
+    "parent_f1": 0.655033152501507,
+    "attribute_accuracy": 0.0,
+    "unmatched_f1": 0.3319716148830073,
+    "page_exact_match": 0.0
+  },
+  "unseen_family": {
+    "n": 121,
+    "valid_json_rate": 0.8760330578512396,
+    "schema_valid_rate": 0.0,
+    "sku_precision": 0.8478837362917399,
+    "sku_recall": 0.807416305716078,
+    "sku_f1": 0.8185020211158601,
+    "parent_f1": 0.6379640561458743,
+    "attribute_accuracy": 0.0,
+    "unmatched_f1": 0.3107974669958141,
+    "page_exact_match": 0.0
+  },
+  "seen_layout": {
+    "n": 131,
+    "valid_json_rate": 0.8473282442748091,
+    "schema_valid_rate": 0.0,
+    "sku_precision": 0.8080120974958259,
+    "sku_recall": 0.795559477980956,
+    "sku_f1": 0.7943341534069349,
+    "parent_f1": 0.6354416575790622,
+    "attribute_accuracy": 0.0,
+    "unmatched_f1": 0.2911767621691286,
+    "page_exact_match": 0.0
+  },
+  "unseen_layout": {
+    "n": 69,
+    "valid_json_rate": 0.927536231884058,
+    "schema_valid_rate": 0.0,
+    "sku_precision": 0.9171434845347889,
+    "sku_recall": 0.8464834704015617,
+    "sku_f1": 0.8703873072928141,
+    "parent_f1": 0.6622958362088797,
+    "attribute_accuracy": 0.0,
+    "unmatched_f1": 0.3722912353347136,
+    "page_exact_match": 0.0
+  },
+  "by_layout": {
+    "bullets": {
+      "n": 24,
+      "valid_json_rate": 0.875,
+      "schema_valid_rate": 0.0,
+      "sku_precision": 0.861359126984127,
+      "sku_recall": 0.8609022556390977,
+      "sku_f1": 0.860152591216421,
+      "parent_f1": 0.6505952380952381,
+      "attribute_accuracy": 0.0,
+      "unmatched_f1": 0.3722943722943723,
+      "page_exact_match": 0.0
+    },
+    "columns": {
+      "n": 37,
+      "valid_json_rate": 0.6756756756756757,
+      "schema_valid_rate": 0.0,
+      "sku_precision": 0.6338530088530089,
+      "sku_recall": 0.5620736708972003,
+      "sku_f1": 0.5792495483131959,
+      "parent_f1": 0.4247104247104247,
+      "attribute_accuracy": 0.0,
+      "unmatched_f1": 0.3570843570843571,
+      "page_exact_match": 0.0
+    },
+    "inline": {
+      "n": 34,
+      "valid_json_rate": 1.0,
+      "schema_valid_rate": 0.0,
+      "sku_precision": 0.9201155354793126,
+      "sku_recall": 0.9828431372549019,
+      "sku_f1": 0.9482661220511576,
+      "parent_f1": 0.9063025210084034,
+      "attribute_accuracy": 0.0,
+      "unmatched_f1": 0.19117647058823528,
+      "page_exact_match": 0.0
+    },
+    "markdown": {
+      "n": 42,
+      "valid_json_rate": 0.9523809523809523,
+      "schema_valid_rate": 0.0,
+      "sku_precision": 0.9456246134817563,
+      "sku_recall": 0.9268518518518518,
+      "sku_f1": 0.9329071471928614,
+      "parent_f1": 0.7979591836734693,
+      "attribute_accuracy": 0.0,
+      "unmatched_f1": 0.3964285714285714,
+      "page_exact_match": 0.0
+    },
+    "matrix": {
+      "n": 27,
+      "valid_json_rate": 0.8888888888888888,
+      "schema_valid_rate": 0.0,
+      "sku_precision": 0.8728395061728395,
+      "sku_recall": 0.7214659881455547,
+      "sku_f1": 0.7731342230038517,
+      "parent_f1": 0.45126396237507344,
+      "attribute_accuracy": 0.0,
+      "unmatched_f1": 0.3347442680776014,
+      "page_exact_match": 0.0
+    },
+    "table": {
+      "n": 36,
+      "valid_json_rate": 0.8611111111111112,
+      "schema_valid_rate": 0.0,
+      "sku_precision": 0.845568783068783,
+      "sku_recall": 0.8150901386195504,
+      "sku_f1": 0.826134179716299,
+      "parent_f1": 0.5861111111111111,
+      "attribute_accuracy": 0.0,
+      "unmatched_f1": 0.26380471380471376,
+      "page_exact_match": 0.0
+    }
+  }
+}

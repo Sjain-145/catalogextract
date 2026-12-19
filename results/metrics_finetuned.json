@@ -1,0 +1,142 @@
+{
+  "model": "saj145/catalogextract-1.5b",
+  "adapter": "",
+  "data": "data/test.jsonl",
+  "n": 200,
+  "max_new_tokens": 843,
+  "seed": 42,
+  "overall": {
+    "n": 200,
+    "valid_json_rate": 1.0,
+    "schema_valid_rate": 1.0,
+    "sku_precision": 1.0,
+    "sku_recall": 0.9771446420161254,
+    "sku_f1": 0.9861923221783404,
+    "parent_f1": 0.965,
+    "attribute_accuracy": 0.9672667430608607,
+    "unmatched_f1": 0.995,
+    "page_exact_match": 0.85
+  },
+  "seen_family": {
+    "n": 79,
+    "valid_json_rate": 1.0,
+    "schema_valid_rate": 1.0,
+    "sku_precision": 1.0,
+    "sku_recall": 0.9833758014137761,
+    "sku_f1": 0.9895500069550703,
+    "parent_f1": 0.9776371308016878,
+    "attribute_accuracy": 0.9914784479192522,
+    "unmatched_f1": 0.9873417721518988,
+    "page_exact_match": 0.9493670886075949
+  },
+  "unseen_family": {
+    "n": 121,
+    "valid_json_rate": 1.0,
+    "schema_valid_rate": 1.0,
+    "sku_precision": 1.0,
+    "sku_recall": 0.9730763643928659,
+    "sku_f1": 0.9840001147621285,
+    "parent_f1": 0.9567493112947658,
+    "attribute_accuracy": 0.9514591010458779,
+    "unmatched_f1": 1.0,
+    "page_exact_match": 0.7851239669421488
+  },
+  "seen_layout": {
+    "n": 131,
+    "valid_json_rate": 1.0,
+    "schema_valid_rate": 1.0,
+    "sku_precision": 1.0,
+    "sku_recall": 1.0,
+    "sku_f1": 1.0,
+    "parent_f1": 1.0,
+    "attribute_accuracy": 0.9930934205743367,
+    "unmatched_f1": 1.0,
+    "page_exact_match": 0.9465648854961832
+  },
+  "unseen_layout": {
+    "n": 69,
+    "valid_json_rate": 1.0,
+    "schema_valid_rate": 1.0,
+    "sku_precision": 1.0,
+    "sku_recall": 0.9337525855539865,
+    "sku_f1": 0.9599777454444651,
+    "parent_f1": 0.8985507246376812,
+    "attribute_accuracy": 0.9182334857526674,
+    "unmatched_f1": 0.9855072463768116,
+    "page_exact_match": 0.6666666666666666
+  },
+  "by_layout": {
+    "bullets": {
+      "n": 24,
+      "valid_json_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "sku_precision": 1.0,
+      "sku_recall": 1.0,
+      "sku_f1": 1.0,
+      "parent_f1": 1.0,
+      "attribute_accuracy": 0.9861111111111112,
+      "unmatched_f1": 1.0,
+      "page_exact_match": 0.9583333333333334
+    },
+    "columns": {
+      "n": 37,
+      "valid_json_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "sku_precision": 1.0,
+      "sku_recall": 1.0,
+      "sku_f1": 1.0,
+      "parent_f1": 1.0,
+      "attribute_accuracy": 1.0,
+      "unmatched_f1": 1.0,
+      "page_exact_match": 0.9459459459459459
+    },
+    "inline": {
+      "n": 34,
+      "valid_json_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "sku_precision": 1.0,
+      "sku_recall": 1.0,
+      "sku_f1": 1.0,
+      "parent_f1": 1.0,
+      "attribute_accuracy": 0.9831932773109244,
+      "unmatched_f1": 1.0,
+      "page_exact_match": 0.9411764705882353
+    },
+    "markdown": {
+      "n": 42,
+      "valid_json_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "sku_precision": 1.0,
+      "sku_recall": 1.0,
+      "sku_f1": 1.0,
+      "parent_f1": 1.0,
+      "attribute_accuracy": 0.9904761904761905,
+      "unmatched_f1": 1.0,
+      "page_exact_match": 0.9047619047619048
+    },
+    "matrix": {
+      "n": 27,
+      "valid_json_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "sku_precision": 1.0,
+      "sku_recall": 0.8307010519712992,
+      "sku_f1": 0.897720905024744,
+      "parent_f1": 0.7407407407407407,
+      "attribute_accuracy": 0.8058559450716314,
+      "unmatched_f1": 0.9629629629629629,
+      "page_exact_match": 0.2962962962962963
+    },
+    "table": {
+      "n": 36,
+      "valid_json_rate": 1.0,
+      "schema_valid_rate": 1.0,
+      "sku_precision": 1.0,
+      "sku_recall": 1.0,
+      "sku_f1": 1.0,
+      "parent_f1": 1.0,
+      "attribute_accuracy": 1.0,
+      "unmatched_f1": 1.0,
+      "page_exact_match": 0.9444444444444444
+    }
+  }
+}

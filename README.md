@@ -8,7 +8,19 @@ Catalog pages mix tables, columns, bullets and prose. One product family (parent
 
 ## Results
 
-Held-out `data/test.jsonl` (200 pages), greedy decoding. Full splits are in [`results/results.md`](results/results.md).
+Held-out `data/test.jsonl` (200 pages), greedy decoding. Trained for 1479.9 s on a Tesla T4 GPU (fp16, 2 epochs, 2000 train / 100 val rows). Full splits are in [`results/results.md`](results/results.md).
+
+| Metric | Base | Fine-tuned |
+| --- | ---: | ---: |
+| valid_json_rate | 0.8750 | 1.0000 |
+| schema_valid_rate | 0.0000 | 1.0000 |
+| sku_precision | 0.8457 | 1.0000 |
+| sku_recall | 0.8131 | 0.9771 |
+| sku_f1 | 0.8206 | 0.9862 |
+| parent_f1 | 0.6447 | 0.9650 |
+| attribute_accuracy | 0.0000 | 0.9673 |
+| unmatched_f1 | 0.3192 | 0.9950 |
+| page_exact_match | 0.0000 | 0.8500 |
 
 ## Quickstart
 
