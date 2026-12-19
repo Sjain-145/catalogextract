@@ -36,7 +36,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--max-new-tokens", type=int, default=0)
     p.add_argument("--margin", type=int, default=128)
     p.add_argument("--seed", type=int, default=42)
-    p.add_argument("--limit", type=int, default=0)
+    p.add_argument("--limit", type=int, default=None)
     p.add_argument("--summarize", action="store_true")
     p.add_argument("--base-metrics", default="results/metrics_base.json")
     p.add_argument("--ft-metrics", default="results/metrics_finetuned.json")
@@ -268,24 +268,7 @@ def split_metrics(scored: list[dict]) -> dict:
 
 
 def gold_new_tokens(tokenizer, row: dict) -> int:
-    prompt = tokenizer.apply_chat_template(
-        [
-            {"role": "system", "content": row["instruction"]},
-            {"role": "user", "content": row["input"]},
-        ],
-        tokenize=True,
-        add_generation_prompt=True,
-    )
-    full = tokenizer.apply_chat_template(
-        [
-            {"role": "system", "content": row["instruction"]},
-            {"role": "user", "content": row["input"]},
-            {"role": "assistant", "content": row["output"]},
-        ],
-        tokenize=True,
-        add_generation_prompt=False,
-    )
-    return max(1, len(full) - len(prompt))
+    return max(1, len(tokenizer(row["output"], add_special_tokens=False)["input_ids"]))
 
 
 def load_eval_model(model_id: str, adapter: str):
@@ -477,12 +460,15 @@ def evaluate(args: argparse.Namespace) -> None:
     torch.manual_seed(args.seed)
 
     rows = read_jsonl(Path(args.data))
-    if args.limit > 0:
+    if args.limit is not None and args.limit > 0:
         rows = rows[: args.limit]
     model, tokenizer = load_eval_model(args.model, args.adapter)
     max_gold = max(gold_new_tokens(tokenizer, r) for r in rows)
     max_new_tokens = args.max_new_tokens if args.max_new_tokens > 0 else max_gold + args.margin
-    print(f"rows={len(rows)} max_gold_new_tokens={max_gold} max_new_tokens={max_new_tokens}")
+    print(f"rows={len(rows)} max_gold_new_tokens={max_gold} max_new_tokens={max_new_tokens}", flush=True)
+    assert max_new_tokens >= max_gold + 32, (
+        f"max_new_tokens ({max_new_tokens}) must be >= max_gold ({max_gold}) + 32"
+    )
 
     scored = []
     preds_out = []
